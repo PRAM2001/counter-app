@@ -1,0 +1,104 @@
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, #f7fbff 0%, #f3f7fb 100%);
+  padding: 2rem;
+  box-sizing: border-box;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+.card {
+  width: 100%;
+  max-width: 460px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(20,30,60,0.08);
+  padding: 28px;
+  text-align: center;
+  border: 1px solid rgba(20,30,60,0.04);
+}
+
+.title {
+  margin: 0 0 18px 0;
+  font-size: 20px;
+  color: #0f1724;
+  letter-spacing: 0.2px;
+}
+
+.count-wrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.count {
+  font-size: 56px;
+  font-weight: 700;
+  color: #0b4a86;
+  background: linear-gradient(90deg, rgba(11,74,134,0.06), rgba(11,74,134,0.03));
+  padding: 14px 22px;
+  border-radius: 10px;
+  min-width: 110px;
+  text-align: center;
+  box-shadow: inset 0 -4px 8px rgba(11,74,134,0.03);
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(20,30,60,0.08);
+  background: #fff;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform .09s ease, box-shadow .09s ease;
+  box-shadow: 0 6px 12px rgba(10,20,40,0.03);
+}
+
+.btn:hover { transform: translateY(-2px); }
+
+.btn.primary {
+  background: linear-gradient(180deg,#1e90ff,#1b7fe6);
+  color: white;
+  border: none;
+  box-shadow: 0 8px 20px rgba(30,120,240,0.18);
+}
+
+.btn.muted {
+  background: transparent;
+  color: #374151;
+}
+
+.add-by {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+
+.amount-input {
+  width: 140px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid rgba(20,30,60,0.08);
+  font-size: 14px;
+  text-align: center;
+  outline: none;
+}
+
+.hint {
+  margin-top: 16px;
+  color: #6b7280;
+  font-size: 13px;
+}
